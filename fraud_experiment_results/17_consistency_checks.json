@@ -1,0 +1,15 @@
+{
+    "dataset_rows_284807": true,
+    "fraud_count_492": true,
+    "test_size_85443": true,
+    "test_fraud_count_148": true,
+    "train_fraud_count_344": true,
+    "scaler_fit_training_only": true,
+    "SMOTE_training_only": true,
+    "test_resampled": false,
+    "PR_AUC_uses_continuous_scores": true,
+    "latency_is_batch_measurement": true,
+    "latency_excludes_preprocessing": true,
+    "latency_excludes_training": true,
+    "latency_excludes_metrics": true
+}

@@ -1,0 +1,6 @@
+{
+    "pr_auc_source": "continuous positive-class probability",
+    "binary_predictions_used_for_pr_auc": false,
+    "precision_recall_f1_source": "thresholded predictions at 0.5",
+    "classification_threshold": 0.5
+}

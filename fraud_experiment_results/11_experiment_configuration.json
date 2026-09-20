@@ -1,0 +1,41 @@
+{
+    "random_state": 42,
+    "test_size": 0.3,
+    "train_test_split": "stratified",
+    "classification_threshold": 0.5,
+    "latency_threshold_ms": 50.0,
+    "warmup_runs": 5,
+    "timing_runs": 30,
+    "dataset_path": "creditcard.csv",
+    "dataset_rows": 284807,
+    "dataset_columns": 31,
+    "training_rows": 199364,
+    "test_rows": 85443,
+    "training_fraud_count_before_SMOTE": 344,
+    "training_legitimate_count_before_SMOTE": 199020,
+    "training_rows_after_SMOTE": 398040,
+    "fraud_count_after_SMOTE": 199020,
+    "legitimate_count_after_SMOTE": 199020,
+    "SMOTE_random_state": 42,
+    "standardized_columns": [
+        "Time",
+        "Amount"
+    ],
+    "scaler_fit_on": "training partition only",
+    "SMOTE_applied_to": "training partition only",
+    "SMOTE_applied_to_test": false,
+    "timed_operation": "model.predict_proba(X_test)",
+    "latency_includes_preprocessing": false,
+    "latency_includes_training": false,
+    "latency_includes_SMOTE": false,
+    "latency_includes_metric_calculation": false,
+    "latency_is_single_transaction_latency": false,
+    "latency_is_batch_latency": true,
+    "models": [
+        "Logistic Regression",
+        "Random Forest",
+        "Gradient Boosting",
+        "XGBoost",
+        "LightGBM"
+    ]
+}
